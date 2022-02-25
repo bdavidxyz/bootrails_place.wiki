@@ -1,7 +1,5 @@
-Here is a list of blog articles, written while building Bootrails. It can help to understand how features where built.
+Welcome !
 
- - https://www.bootrails.com/blog/action-mailer-tutorial/
- - https://www.bootrails.com/blog/rails-sidekiq-tutorial/
- - https://www.bootrails.com/blog/rails-cypress-testing/
- - https://www.bootrails.com/blog/vitejs-rails-a-wonderful-combination/
- - https://www.bootrails.com/blog/rails-authentication-with-rodauth-an-elegant-gem/
+   This wiki is here to help Bootrails users to make their app work properly.
+
+David & Shino.
